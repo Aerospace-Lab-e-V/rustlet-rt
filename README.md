@@ -9,7 +9,7 @@ Edit `activate` so it contains all your paths and env variables.
 
 ```bash
 # Activate the env
-source <TODO>
+source activate
 
 ```
 
