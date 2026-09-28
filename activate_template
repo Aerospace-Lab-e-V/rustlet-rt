@@ -1,16 +1,12 @@
-#
 # setup path to Zephyr environment
-#
 
 export ZEPHYR_PROJECT_PATH=<path to Zephyr project>
+export ZEPHYR_SDK_PATH="$HOME/zephyr-sdk-0.17.4"
 
-#
 # setup Rustlet-RT environment
-#
 
 export ETL_PATH=<path to ETL library>
 export OSAL_PATH=<path to OSAL library>
 export RUSTLETS_PATH=<path to Rustlets>
-
-export RUSTLET_RT_APPLICATIONS_PATH=<path to applications>
 export RUSTLET_RT_APPLICATION=<name of application under construction>
+export RUSTLET_RT_APPLICATIONS_PATH=<path to applications>
